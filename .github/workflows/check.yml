@@ -3,7 +3,7 @@ name: Domain Watch scheduled check
 on:
   schedule:
     # 每小时的 11 分和 41 分运行，避开整点高峰；约每 30 分钟一次。
-    - cron: "11-59/30 * * * *"
+    - cron: "11,41 * * * *"
   workflow_dispatch:
     inputs:
       source:
