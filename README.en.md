@@ -2,7 +2,7 @@
 
 Domain availability and expiry monitor running entirely on **GitHub Pages + GitHub Actions + GitHub Issues**: one public repository, **no always-on server, no Cloudflare resources, zero npm dependencies**.
 
-- Live dashboard: <https://luwei571.github.io/domain-watch/>
+- Live dashboard: <https://domain.sceau.de/>
 - Repository: <https://github.com/luwei571/domain-watch>
 
 > This is a public repository: `data/state.json`, the watchlist and alert Issues are public. Do not add sensitive domains.
@@ -88,7 +88,7 @@ node scripts/check.mjs --source manual --notify=false   # full local check, no G
 | Field | Default | Purpose |
 | --- | --- | --- |
 | `repo` | `luwei571/domain-watch` | `owner/name`, used for Issue links and notification API |
-| `publicUrl` | `https://luwei571.github.io/domain-watch/` | Published Pages URL shown in Issues and UI |
+| `publicUrl` | `https://domain.sceau.de/` | Published Pages URL shown in Issues and UI |
 | `intervalMinutes` | `30` | Display only; keep in sync with the workflow cron |
 | `maxDomains` | `500` | Watchlist size limit |
 | `maxChecksPerRun` | `80` | Max domains checked per run |

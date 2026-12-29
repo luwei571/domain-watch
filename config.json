@@ -1,6 +1,6 @@
 {
   "repo": "luwei571/domain-watch",
-  "publicUrl": "https://luwei571.github.io/domain-watch/",
+  "publicUrl": "https://domain.sceau.de/",
   "intervalMinutes": 30,
   "maxDomains": 500,
   "maxChecksPerRun": 80,

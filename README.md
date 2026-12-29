@@ -2,7 +2,7 @@
 
 域名可注册与到期监控工具，基于 **GitHub Pages + GitHub Actions + GitHub Issues** 运行：全公开单仓库，**零常驻服务器、零 Cloudflare 资源、零 npm 依赖**。
 
-- 演示 / 管理台：<https://luwei571.github.io/domain-watch/>
+- 演示 / 管理台：<https://domain.sceau.de/>
 - 仓库：<https://github.com/luwei571/domain-watch>
 
 > 公开仓库意味着 `data/state.json`、监控域名列表和告警 Issue 都是公开的，请勿添加敏感域名。
@@ -95,7 +95,7 @@ node scripts/check.mjs --source manual --notify=false
 | 字段 | 默认值 | 说明 |
 | --- | --- | --- |
 | `repo` | `luwei571/domain-watch` | 仓库 `owner/name`，用于 Issue 链接与通知 API |
-| `publicUrl` | `https://luwei571.github.io/domain-watch/` | 部署后的 Pages 地址，显示在 Issue 与页面中 |
+| `publicUrl` | `https://domain.sceau.de/` | 部署后的 Pages 地址，显示在 Issue 与页面中 |
 | `intervalMinutes` | `30` | 仅用于页面展示；与实际 cron 保持一致 |
 | `maxDomains` | `500` | 监控列表上限 |
 | `maxChecksPerRun` | `80` | 单轮最多检查数量 |
