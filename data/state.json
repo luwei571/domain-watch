@@ -1,7 +1,7 @@
 {
   "version": 2,
   "createdAt": "2026-12-29T02:22:20.911Z",
-  "updatedAt": "2026-12-29T14:55:38.746Z",
+  "updatedAt": "2026-12-29T15:31:46.774Z",
   "domains": [
     {
       "id": "demo00000001",
@@ -68,9 +68,54 @@
       "lastError": null,
       "active": true,
       "createdAt": "2026-12-29T02:57:17.047Z"
+    },
+    {
+      "id": "87a4b6e572b1",
+      "domain": "chuantu.biz",
+      "display": "chuantu.biz",
+      "tld": "biz",
+      "status": "registered",
+      "detail": "RDAP 已找到注册记录",
+      "source": "issue",
+      "sourceType": "rdap",
+      "registrar": "NameCheap, Inc.",
+      "registeredAt": "2012-04-11T01:10:13Z",
+      "expiresAt": "2027-04-10T23:59:59Z",
+      "nameservers": "ns2.4.cn, ns1.4.cn",
+      "checkedAt": "2026-12-29T15:31:45.750Z",
+      "notifiedAt": null,
+      "notificationIssue": null,
+      "notificationError": null,
+      "expiryAlert": null,
+      "lastError": null,
+      "active": true,
+      "createdAt": "2026-12-29T15:31:44.941Z"
     }
   ],
   "history": [
+    {
+      "id": "8d9378210d",
+      "at": "2026-12-29T15:31:45.750Z",
+      "domainId": "87a4b6e572b1",
+      "domain": "chuantu.biz",
+      "status": "registered",
+      "source": "rdap",
+      "message": "RDAP 已找到注册记录",
+      "notified": false,
+      "notificationError": null,
+      "expiryAlertSent": false,
+      "expiryAlertError": null,
+      "previous": "unknown"
+    },
+    {
+      "id": "89f3708d97",
+      "at": "2026-12-29T15:31:44.941Z",
+      "domain": "chuantu.biz",
+      "status": "unknown",
+      "source": "add",
+      "message": "新增 1 个域名",
+      "notified": false
+    },
     {
       "id": "73da4d110b",
       "at": "2026-12-29T02:57:17.286Z",
@@ -123,14 +168,14 @@
       "previous": "unknown"
     }
   ],
-  "lastRunAt": "2026-12-29T14:55:38.746Z",
+  "lastRunAt": "2026-12-29T15:31:46.774Z",
   "lastRunStats": {
-    "source": "scheduled",
-    "total": 3,
-    "checked": 3,
-    "available": 1,
+    "source": "issue-add",
+    "total": 1,
+    "checked": 1,
+    "available": 0,
     "registered": 1,
-    "unknown": 1,
+    "unknown": 0,
     "errors": 0,
     "notified": 0,
     "expiryNotified": 0
