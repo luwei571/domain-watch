@@ -1,7 +1,7 @@
 {
   "version": 2,
   "createdAt": "2026-12-29T02:22:20.911Z",
-  "updatedAt": "2026-12-29T02:30:02.405Z",
+  "updatedAt": "2026-12-29T02:57:18.498Z",
   "domains": [
     {
       "id": "demo00000001",
@@ -46,9 +46,54 @@
       "lastError": null,
       "active": true,
       "createdAt": "2026-12-29T02:22:20.911Z"
+    },
+    {
+      "id": "915eb2e28cf9",
+      "domain": "medooo.com",
+      "display": "medooo.com",
+      "tld": "com",
+      "status": "registered",
+      "detail": "RDAP 已找到注册记录",
+      "source": "issue",
+      "sourceType": "rdap",
+      "registrar": "Alibaba Cloud Computing Ltd. d/b/a HiChina (www.net.cn)",
+      "registeredAt": "2025-03-18T09:14:21Z",
+      "expiresAt": "2027-03-18T09:14:21Z",
+      "nameservers": "DNS17.HICHINA.COM, DNS18.HICHINA.COM",
+      "checkedAt": "2026-12-29T02:57:17.286Z",
+      "notifiedAt": null,
+      "notificationIssue": null,
+      "notificationError": null,
+      "expiryAlert": null,
+      "lastError": null,
+      "active": true,
+      "createdAt": "2026-12-29T02:57:17.047Z"
     }
   ],
   "history": [
+    {
+      "id": "73da4d110b",
+      "at": "2026-12-29T02:57:17.286Z",
+      "domainId": "915eb2e28cf9",
+      "domain": "medooo.com",
+      "status": "registered",
+      "source": "rdap",
+      "message": "RDAP 已找到注册记录",
+      "notified": false,
+      "notificationError": null,
+      "expiryAlertSent": false,
+      "expiryAlertError": null,
+      "previous": "unknown"
+    },
+    {
+      "id": "603800b079",
+      "at": "2026-12-29T02:57:17.047Z",
+      "domain": "medooo.com",
+      "status": "unknown",
+      "source": "add",
+      "message": "新增 1 个域名",
+      "notified": false
+    },
     {
       "id": "983a2fe475",
       "at": "2026-12-29T02:25:03.901Z",
@@ -78,16 +123,16 @@
       "previous": "unknown"
     }
   ],
-  "lastRunAt": "2026-12-29T02:25:07.112Z",
+  "lastRunAt": "2026-12-29T02:57:18.497Z",
   "lastRunStats": {
-    "source": "manual",
-    "total": 2,
-    "checked": 2,
-    "available": 1,
-    "registered": 0,
-    "unknown": 1,
+    "source": "issue-add",
+    "total": 1,
+    "checked": 1,
+    "available": 0,
+    "registered": 1,
+    "unknown": 0,
     "errors": 0,
-    "notified": 1,
+    "notified": 0,
     "expiryNotified": 0
   },
   "lastRunUrl": "https://github.com/luwei571/domain-watch/actions/runs/52432855025",
