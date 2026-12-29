@@ -1,7 +1,7 @@
 {
   "version": 2,
   "createdAt": "2026-12-29T02:22:20.911Z",
-  "updatedAt": "2026-12-29T02:22:20.911Z",
+  "updatedAt": "2026-12-29T02:25:07.113Z",
   "domains": [
     {
       "id": "demo00000001",
@@ -16,9 +16,9 @@
       "registeredAt": "",
       "expiresAt": "",
       "nameservers": "",
-      "checkedAt": "2026-12-29T02:22:16.907Z",
-      "notifiedAt": null,
-      "notificationIssue": null,
+      "checkedAt": "2026-12-29T02:25:02.539Z",
+      "notifiedAt": "2026-12-29T02:25:03.900Z",
+      "notificationIssue": 1,
       "notificationError": null,
       "expiryAlert": null,
       "lastError": null,
@@ -38,7 +38,7 @@
       "registeredAt": "",
       "expiresAt": "",
       "nameservers": "",
-      "checkedAt": "2026-12-29T02:22:19.626Z",
+      "checkedAt": "2026-12-29T02:25:06.087Z",
       "notifiedAt": null,
       "notificationIssue": null,
       "notificationError": null,
@@ -49,6 +49,20 @@
     }
   ],
   "history": [
+    {
+      "id": "983a2fe475",
+      "at": "2026-12-29T02:25:03.901Z",
+      "domainId": "demo00000001",
+      "domain": "domainwatch-demo-20261229.com",
+      "status": "available",
+      "source": "rdap+whois",
+      "message": "RDAP 404 复核通过；WHOIS（whois.verisign-grs.com）也确认可注册",
+      "notified": true,
+      "notificationError": null,
+      "expiryAlertSent": false,
+      "expiryAlertError": null,
+      "previous": "available"
+    },
     {
       "id": "ec94a3b6dc",
       "at": "2026-12-29T02:22:16.907Z",
@@ -64,19 +78,19 @@
       "previous": "unknown"
     }
   ],
-  "lastRunAt": "2026-12-29T02:22:20.910Z",
+  "lastRunAt": "2026-12-29T02:25:07.112Z",
   "lastRunStats": {
-    "source": "local",
+    "source": "manual",
     "total": 2,
     "checked": 2,
     "available": 1,
     "registered": 0,
     "unknown": 1,
     "errors": 0,
-    "notified": 0,
+    "notified": 1,
     "expiryNotified": 0
   },
-  "lastRunUrl": null,
+  "lastRunUrl": "https://github.com/luwei571/domain-watch/actions/runs/52432855025",
   "settings": {
     "notificationChannel": "github-issues"
   }
