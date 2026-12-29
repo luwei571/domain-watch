@@ -1,7 +1,7 @@
 {
   "version": 2,
   "createdAt": "2026-12-29T02:22:20.911Z",
-  "updatedAt": "2026-12-29T02:27:01.987Z",
+  "updatedAt": "2026-12-29T02:28:08.550Z",
   "domains": [
     {
       "id": "demo00000001",
@@ -46,31 +46,19 @@
       "lastError": null,
       "active": true,
       "createdAt": "2026-12-29T02:22:20.911Z"
-    },
-    {
-      "id": "3c8d988f2ff1",
-      "domain": "demo-add-20261229.org",
-      "display": "demo-add-20261229.org",
-      "tld": "org",
-      "status": "unknown",
-      "detail": "等待首次检查",
-      "source": "issue",
-      "sourceType": "",
-      "registrar": "",
-      "registeredAt": "",
-      "expiresAt": "",
-      "nameservers": "",
-      "checkedAt": null,
-      "notifiedAt": null,
-      "notificationIssue": null,
-      "notificationError": null,
-      "expiryAlert": null,
-      "lastError": null,
-      "active": true,
-      "createdAt": "2026-12-29T02:27:01.986Z"
     }
   ],
   "history": [
+    {
+      "id": "2bbf6082af",
+      "at": "2026-12-29T02:28:08.550Z",
+      "domainId": "3c8d988f2ff1",
+      "domain": "demo-add-20261229.org",
+      "status": "unknown",
+      "source": "delete",
+      "message": "已从监控列表移除",
+      "notified": false
+    },
     {
       "id": "5fac54acd8",
       "at": "2026-12-29T02:27:01.987Z",
