@@ -1,7 +1,7 @@
 {
   "version": 2,
   "createdAt": "2026-12-29T02:22:20.911Z",
-  "updatedAt": "2026-12-29T15:31:46.774Z",
+  "updatedAt": "2026-12-29T15:54:43.133Z",
   "domains": [
     {
       "id": "demo00000001",
@@ -16,7 +16,7 @@
       "registeredAt": "",
       "expiresAt": "",
       "nameservers": "",
-      "checkedAt": "2026-12-29T14:55:34.246Z",
+      "checkedAt": "2026-12-29T15:54:37.132Z",
       "notifiedAt": "2026-12-29T02:25:03.900Z",
       "notificationIssue": 1,
       "notificationError": null,
@@ -38,7 +38,7 @@
       "registeredAt": "",
       "expiresAt": "",
       "nameservers": "",
-      "checkedAt": "2026-12-29T14:55:36.430Z",
+      "checkedAt": "2026-12-29T15:54:39.366Z",
       "notifiedAt": null,
       "notificationIssue": null,
       "notificationError": null,
@@ -60,7 +60,7 @@
       "registeredAt": "2025-03-18T09:14:21Z",
       "expiresAt": "2027-03-18T09:14:21Z",
       "nameservers": "DNS17.HICHINA.COM, DNS18.HICHINA.COM",
-      "checkedAt": "2026-12-29T14:55:37.676Z",
+      "checkedAt": "2026-12-29T15:54:40.709Z",
       "notifiedAt": null,
       "notificationIssue": null,
       "notificationError": null,
@@ -82,7 +82,7 @@
       "registeredAt": "2012-04-11T01:10:13Z",
       "expiresAt": "2027-04-10T23:59:59Z",
       "nameservers": "ns2.4.cn, ns1.4.cn",
-      "checkedAt": "2026-12-29T15:31:45.750Z",
+      "checkedAt": "2026-12-29T15:54:42.160Z",
       "notifiedAt": null,
       "notificationIssue": null,
       "notificationError": null,
@@ -168,19 +168,19 @@
       "previous": "unknown"
     }
   ],
-  "lastRunAt": "2026-12-29T15:31:46.774Z",
+  "lastRunAt": "2026-12-29T15:54:43.133Z",
   "lastRunStats": {
-    "source": "issue-add",
-    "total": 1,
-    "checked": 1,
-    "available": 0,
-    "registered": 1,
-    "unknown": 0,
+    "source": "scheduled",
+    "total": 4,
+    "checked": 4,
+    "available": 1,
+    "registered": 2,
+    "unknown": 1,
     "errors": 0,
     "notified": 0,
     "expiryNotified": 0
   },
-  "lastRunUrl": "https://github.com/luwei571/domain-watch/actions/runs/52546363356",
+  "lastRunUrl": "https://github.com/luwei571/domain-watch/actions/runs/52557470492",
   "settings": {
     "notificationChannel": "github-issues"
   }
