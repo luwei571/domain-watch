@@ -1,0 +1,33 @@
+name: 添加监控域名
+description: 提交域名列表，由 GitHub Actions 加入监控（可选立即检查）
+title: "[添加] "
+labels:
+  - command
+  - add-domain
+body:
+  - type: markdown
+    attributes:
+      value: |
+        提交后由 GitHub Actions 自动处理：规范化域名、去重、写入监控列表，并在本 Issue 中回复结果。
+        仓库与监控列表是公开的，请勿提交敏感域名。
+  - type: textarea
+    id: domains
+    attributes:
+      label: 要监控的域名
+      description: 一行一个，支持一次粘贴多个；会自动去掉协议、路径和常见 www. 前缀。
+      placeholder: |
+        example.com
+        example.org
+    validations:
+      required: true
+  - type: dropdown
+    id: check_after
+    attributes:
+      label: 加入后是否立即检查
+      description: 选择“是”会在本次 Actions 运行中立即检查（受单轮检查数量上限限制）。
+      options:
+        - "是"
+        - "否"
+      default: 0
+    validations:
+      required: true

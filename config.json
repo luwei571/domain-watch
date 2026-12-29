@@ -1,0 +1,17 @@
+{
+  "repo": "luwei571/domain-watch",
+  "publicUrl": "https://luwei571.github.io/domain-watch/",
+  "intervalMinutes": 30,
+  "maxDomains": 500,
+  "maxChecksPerRun": 80,
+  "requestTimeoutMs": 15000,
+  "verification": {
+    "rdapRecheck": true,
+    "rdapRecheckDelayMs": 700,
+    "whoisTimeoutMs": 10000
+  },
+  "notifications": {
+    "channel": "github-issues",
+    "issueAssignee": "luwei571"
+  }
+}

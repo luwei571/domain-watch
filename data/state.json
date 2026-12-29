@@ -1,0 +1,83 @@
+{
+  "version": 2,
+  "createdAt": "2026-12-29T02:22:20.911Z",
+  "updatedAt": "2026-12-29T02:22:20.911Z",
+  "domains": [
+    {
+      "id": "demo00000001",
+      "domain": "domainwatch-demo-20261229.com",
+      "display": "domainwatch-demo-20261229.com",
+      "tld": "com",
+      "status": "available",
+      "detail": "RDAP 404 复核通过；WHOIS（whois.verisign-grs.com）也确认可注册",
+      "source": "seed",
+      "sourceType": "RDAP + WHOIS",
+      "registrar": "",
+      "registeredAt": "",
+      "expiresAt": "",
+      "nameservers": "",
+      "checkedAt": "2026-12-29T02:22:16.907Z",
+      "notifiedAt": null,
+      "notificationIssue": null,
+      "notificationError": null,
+      "expiryAlert": null,
+      "lastError": null,
+      "active": true,
+      "createdAt": "2026-12-29T02:22:20.911Z"
+    },
+    {
+      "id": "demo00000002",
+      "domain": "demo-pending.dev",
+      "display": "demo-pending.dev",
+      "tld": "dev",
+      "status": "unknown",
+      "detail": "RDAP 显示可注册，但 WHOIS 二次确认失败：getaddrinfo ENOTFOUND whois.nic.google，已标记待确认",
+      "source": "seed",
+      "sourceType": "二次确认",
+      "registrar": "",
+      "registeredAt": "",
+      "expiresAt": "",
+      "nameservers": "",
+      "checkedAt": "2026-12-29T02:22:19.626Z",
+      "notifiedAt": null,
+      "notificationIssue": null,
+      "notificationError": null,
+      "expiryAlert": null,
+      "lastError": null,
+      "active": true,
+      "createdAt": "2026-12-29T02:22:20.911Z"
+    }
+  ],
+  "history": [
+    {
+      "id": "ec94a3b6dc",
+      "at": "2026-12-29T02:22:16.907Z",
+      "domainId": "demo00000001",
+      "domain": "domainwatch-demo-20261229.com",
+      "status": "available",
+      "source": "rdap+whois",
+      "message": "RDAP 404 复核通过；WHOIS（whois.verisign-grs.com）也确认可注册",
+      "notified": false,
+      "notificationError": null,
+      "expiryAlertSent": false,
+      "expiryAlertError": null,
+      "previous": "unknown"
+    }
+  ],
+  "lastRunAt": "2026-12-29T02:22:20.910Z",
+  "lastRunStats": {
+    "source": "local",
+    "total": 2,
+    "checked": 2,
+    "available": 1,
+    "registered": 0,
+    "unknown": 1,
+    "errors": 0,
+    "notified": 0,
+    "expiryNotified": 0
+  },
+  "lastRunUrl": null,
+  "settings": {
+    "notificationChannel": "github-issues"
+  }
+}

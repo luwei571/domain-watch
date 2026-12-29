@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Domain Watch 管理台
+    url: https://luwei571.github.io/domain-watch/
+    about: 查看监控列表与最近一次检查结果
+  - name: GitHub Actions 运行记录
+    url: https://github.com/luwei571/domain-watch/actions
+    about: 查看定时检查和 Issue 命令的执行日志

@@ -1,0 +1,33 @@
+name: 域名监控命令
+description: 立即检查、移除、暂停/恢复监控，或试查域名（不加入列表）
+title: "[命令] "
+labels:
+  - command
+body:
+  - type: markdown
+    attributes:
+      value: |
+        只有仓库所有者或协作者可以执行命令；处理结果会回复在本 Issue 中。
+        除“立即检查全部”外，请在下方填写一个或多个域名。
+  - type: dropdown
+    id: action
+    attributes:
+      label: 操作
+      options:
+        - 立即检查全部
+        - 立即检查指定域名
+        - 移除域名
+        - 暂停监控
+        - 恢复监控
+        - 试查域名（不加入）
+      default: 0
+    validations:
+      required: true
+  - type: textarea
+    id: domains
+    attributes:
+      label: 域名
+      description: 一行一个。移除/暂停/恢复/检查请填写监控列表中的域名；试查可以直接填写任意候选域名（单次最多 5 个）。
+      placeholder: |
+        example.com
+        example.org

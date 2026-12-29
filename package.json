@@ -1,0 +1,17 @@
+{
+  "name": "domain-watch",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "GitHub Pages + GitHub Actions 域名可注册与到期监控（公开单仓库，无常驻服务）",
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check public/app.js && node --check scripts/check.mjs && node --check scripts/commands.mjs && node --check scripts/build-site.mjs && node --check scripts/preview.mjs",
+    "build": "node scripts/build-site.mjs",
+    "preview": "node scripts/preview.mjs",
+    "check:domains": "node scripts/check.mjs --source manual --notify=false"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
