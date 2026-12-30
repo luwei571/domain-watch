@@ -1,7 +1,7 @@
 {
   "version": 2,
   "createdAt": "2026-12-29T02:22:20.911Z",
-  "updatedAt": "2026-12-30T03:57:48.240Z",
+  "updatedAt": "2026-12-30T05:00:27.611Z",
   "domains": [
     {
       "id": "demo00000001",
@@ -16,7 +16,7 @@
       "registeredAt": "",
       "expiresAt": "",
       "nameservers": "",
-      "checkedAt": "2026-12-30T03:57:42.365Z",
+      "checkedAt": "2026-12-30T05:00:21.955Z",
       "notifiedAt": "2026-12-29T02:25:03.900Z",
       "notificationIssue": 1,
       "notificationError": null,
@@ -38,7 +38,7 @@
       "registeredAt": "",
       "expiresAt": "",
       "nameservers": "",
-      "checkedAt": "2026-12-30T03:57:44.326Z",
+      "checkedAt": "2026-12-30T05:00:24.087Z",
       "notifiedAt": null,
       "notificationIssue": null,
       "notificationError": null,
@@ -60,7 +60,7 @@
       "registeredAt": "2025-03-18T09:14:21Z",
       "expiresAt": "2027-03-18T09:14:21Z",
       "nameservers": "DNS17.HICHINA.COM, DNS18.HICHINA.COM",
-      "checkedAt": "2026-12-30T03:57:45.557Z",
+      "checkedAt": "2026-12-30T05:00:25.209Z",
       "notifiedAt": null,
       "notificationIssue": null,
       "notificationError": null,
@@ -82,7 +82,7 @@
       "registeredAt": "2012-04-11T01:10:13Z",
       "expiresAt": "2027-04-10T23:59:59Z",
       "nameservers": "ns2.4.cn, ns1.4.cn",
-      "checkedAt": "2026-12-30T03:57:47.074Z",
+      "checkedAt": "2026-12-30T05:00:26.549Z",
       "notifiedAt": null,
       "notificationIssue": null,
       "notificationError": null,
@@ -168,7 +168,7 @@
       "previous": "unknown"
     }
   ],
-  "lastRunAt": "2026-12-30T03:57:48.240Z",
+  "lastRunAt": "2026-12-30T05:00:27.611Z",
   "lastRunStats": {
     "source": "scheduled",
     "total": 4,
@@ -180,7 +180,7 @@
     "notified": 0,
     "expiryNotified": 0
   },
-  "lastRunUrl": "https://github.com/luwei571/domain-watch/actions/runs/52675056970",
+  "lastRunUrl": "https://github.com/luwei571/domain-watch/actions/runs/52683208953",
   "settings": {
     "notificationChannel": "github-issues"
   }
